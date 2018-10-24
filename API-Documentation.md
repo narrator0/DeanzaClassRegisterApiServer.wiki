@@ -116,6 +116,9 @@ Note subscriptions require the JWT token provided when signup or login. Include 
 
 ```json
 {
-  "crn": "100000"
+  "crn": "100000",
+  "type": "subscribe",
 }
 ```
+
+> type should be one of "subscribe", "like", or "calendar"
