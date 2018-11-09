@@ -165,3 +165,19 @@ Note subscriptions require the JWT token provided when signup or login. Include 
 ```
 
 > type should be one of "subscribe", "like", or "calendar"
+
+## Read Notification API
+
+Mark a notification as read.
+
+### Route
+
+```
+PATCH /notification/:id/read
+```
+
+> Replace `:id` with the id of the notification.
+
+### Authentication
+
+Required.
