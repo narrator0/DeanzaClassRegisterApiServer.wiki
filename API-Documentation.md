@@ -2,7 +2,7 @@
 
 This page lists all the open APIs you can use in [https://api.daclassplanner.com](https://api.daclassplanner.com).
 
-## Course API
+## Course List API
 
 List all the courses as well as all of the classes it has.
 
@@ -21,32 +21,15 @@ GET /courses
   "total": 1,
   "data": [
     {
-      "id": 679,
-      "crn": "00002",
+      "id": 2635,
+      "crn": "35756",
       "course": "ACCT 1A",
-      "created_at": "2018-07-04T09:13:13.000Z",
-      "updated_at": "2018-08-22T18:19:05.000Z",
       "department": "ACCT",
-      "status": "Full",
-      "campus": "DA",
-      "units": 5,
-      "seats_available": 0,
-      "waitlist_slots_available": 0,
-      "waitlist_slots_capacity": 10,
-      "quarter": "F2018",
-      "lectures": [
-        {
-          "id": 815,
-          "title": "Financial Accounting I",
-          "days": "·T·R···",
-          "times": "08:30 AM-10:20 AM",
-          "instructor": "Jeffrey West",
-          "location": "L74",
-          "course_id": 679,
-          "created_at": "2018-07-04T09:13:13.000Z",
-          "updated_at": "2018-08-18T05:40:36.000Z"
-        }
-      ]
+      "status": "Open",
+      "cached_lecture": {
+        "title": "Financial Accounting I",
+        "instructor": "Lauri Hammond"
+      }
     }
   ]
 }
@@ -59,6 +42,66 @@ Option | Default | Description |
 dept | N/A | filter by department |
 quarter | F2018 | filter by quarter |
 sortBy | id | sort using either id, course, or crn |
+
+## Single Course API
+
+This API shows a single course.
+
+### Route
+
+```
+GET /courses/:id
+```
+
+> Replace `:id` with the id of the course.
+
+### Example Data
+
+```json
+{
+  "id": 2635,
+  "crn": "35756",
+  "course": "ACCT 1A",
+  "created_at": "2018-11-07T22:55:51.000Z",
+  "updated_at": "2018-11-07T22:56:30.000Z",
+  "department": "ACCT",
+  "status": "Open",
+  "campus": "DA",
+  "units": 5,
+  "seats_available": 40,
+  "waitlist_slots_available": 5,
+  "waitlist_slots_capacity": 5,
+  "quarter": "W2019",
+  "description": "The primary objective of this course is to help students learn how accounting meets the information needs of various users by developing and communicating information that is used in decision-making. Accordingly, the expected student outcome is the demonstration that the student can read, analyze and interpret external financial statements.",
+  "class_material": "http://books.deanza.edu/SelectCourses.aspx?src=2&type=2&stoid=136&trm=WINTER%2019&cid=35756",
+  "prerequisites_note": "Not open to students with credit in ACCT 1AH.)",
+  "prerequisites_advisory": "EWRT 211 and READ 211 (or LART 211), or ESL 272 and 273; MATH 212 or equivalent.",
+  "lectures": [
+    {
+      "id": 3289,
+      "title": "Financial Accounting I",
+      "days": "M·W····",
+      "times": "08:30 AM-10:20 AM",
+      "instructor": "Lauri Hammond",
+      "location": "L74",
+      "course_id": 2635,
+      "created_at": "2018-11-07T22:55:51.000Z",
+      "updated_at": "2018-11-07T22:55:51.000Z"
+    },
+    {
+      "id": 3290,
+      "title": "TBA",
+      "days": "·······",
+      "times": "TBA-TBA",
+      "instructor": "",
+      "location": "ONLINE",
+      "course_id": 2635,
+      "created_at": "2018-11-07T22:55:51.000Z",
+      "updated_at": "2018-11-07T22:55:51.000Z"
+    }
+  ]
+}
+```
 
 ## Signup API
 
