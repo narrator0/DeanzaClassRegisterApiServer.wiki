@@ -2,6 +2,16 @@
 
 This page lists all the open APIs you can use in [https://api.daclassplanner.com](https://api.daclassplanner.com).
 
+## Quarter List API (v0.1.8)
+
+List all the available quarter options in the database.
+
+### Route
+
+```
+GET /courses/quarters
+```
+
 ## Course List API
 
 List all the courses as well as all of the classes it has.
