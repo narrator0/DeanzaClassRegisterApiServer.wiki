@@ -191,3 +191,17 @@ PATCH /notification/:id/read
 ### Authentication
 
 Required.
+
+## Read All Notification API (v0.1.8)
+
+Mark every notification as read.
+
+### Route
+
+```
+PATCH /notification/readAll
+```
+
+### Authentication
+
+Required.
