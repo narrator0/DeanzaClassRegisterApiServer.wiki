@@ -44,6 +44,25 @@ Option | Default | Description |
 ------ | ------- | ----------- |
 type | 'subscribe' | 'subscribe', 'like', or 'calendar' |
 
+### Example Data
+
+```json
+[
+  {
+    "id": 1,
+    "user_id": 1,
+    "read": null,
+    "read_at": null,
+    "message": "The class MATH 2A that you've subscribed to has changed its status from Waitlist to Full",
+    "data": {
+      "course_id": 3902
+    },     
+    "created_at": "2018-11-16T19:01:06.000Z",
+    "updated_at": "2018-11-16T19:01:06.000Z"
+  },
+]
+```
+
 ## User Notification API
 
 Get all the notifications of a user.
