@@ -21,9 +21,12 @@ PATCH /users
   "user[email]": "user@newemail.com",
   "user[password]": "New password",
   "user[name]": "new name",
-  "user[avatar]": *file upload*,
 }
 ```
+
+### Avatar upload
+
+Attach image to `"user[avatar]"` to update user avatar.
 
 ## User Subscription API
 
