@@ -19,7 +19,9 @@ PATCH /users
 ```json
 {
   "user[email]": "user@newemail.com",
-  "user[password]": "New password"
+  "user[password]": "New password",
+  "user[name]": "new name",
+  "user[avatar]": *file upload*,
 }
 ```
 
