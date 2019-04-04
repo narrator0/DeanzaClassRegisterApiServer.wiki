@@ -72,5 +72,26 @@ Get all the notifications of a user.
 ```
 GET /user/notifications
 ```
+## User Information API (v0.2.4)
+
+Get all the information of a user.
+
+### Route
+
+```
+GET /user/information
+```
+
+### Example Data
+
+```json
+{
+  "email": "test@gmail.com",
+  "created_at": "2018-05-30T05:43:32.000Z",
+  "updated_at": "2019-04-04T03:08:52.000Z",
+  "name": "user name",
+  "avatar_url": "some url",
+}
+```
 
 
