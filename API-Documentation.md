@@ -205,3 +205,19 @@ PATCH /notification/readAll
 ### Authentication
 
 Required.
+
+## Password Reset API
+
+### Route
+
+```
+POST /users/password
+```
+
+### Params
+
+```json
+{
+  "user[email]": "test@gmail.com",
+}
+```
